@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it."
+title: "Power-Law Voting in Decentralized Governance"
+type: software
+authors:
+  - family-names: Srivastava
+    given-names: Sharvina
+    orcid: "https://orcid.org/0009-0009-5869-2197"
+version: "1.0.0"
+date-released: 2026-12-10
+repository-code: "https://github.com/thetarocks/arbitrum-quadratic-voting-simulation"

@@ -1,0 +1,2 @@
+observed_delta,observed_reversals,simulations,defined_simulations,null_mean_delta,null_median_delta,null_std_delta,null_2_5_percentile,null_97_5_percentile,observed_minus_null_mean,lower_tail_p,two_sided_tail_p,mean_null_reversals,seed
+-0.8380952380952381,8,1000,994,-0.9182316541558977,-0.9311422413793103,0.07100039356974838,-1.0,-0.7495752427184467,0.08013641606065958,0.8793969849246231,0.24321608040201004,4.549,20261210

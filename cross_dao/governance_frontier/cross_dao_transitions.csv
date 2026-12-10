@@ -1,0 +1,27 @@
+dao,proposal_id,title,alpha_lower,alpha_upper,previous_winner,new_winner
+Arbitrum,0x04c5984e2e2b8270a793bfb1bbe35c2c8a360429e2e1a5e72a3917215c51144d,Partner with ETH Bucharest 2025,0.53,0.54,"FOR, with POAP - $69,300","FOR, without POAP - $55,800"
+Arbitrum,0x0aca1e2dd1d7ac5f6b687fe68fc8ed11affbb0ea261511736cc50498d55006a2,Wormhole STIP Proposal - Round 1,0.43,0.44,For,Against
+Arbitrum,0x0aca1e2dd1d7ac5f6b687fe68fc8ed11affbb0ea261511736cc50498d55006a2,Wormhole STIP Proposal - Round 1,0.63,0.64,Against,For
+Arbitrum,0x107fc8aecc6054725266830cd9097b7ff71f632c708c5ca39e58c5be88f46f14,[Non-consitutional] User Research: Why build on Arbitrum?,0.52,0.53,Arbitrum + 2 others (SOL + OP),Against
+Aave,0x112aaa499108a4f0eca0caebf90060d32d97cba877cf095473da8ff0822f30fb,[ARFC] Gauntlet recommendation for WETH Uopt on Ethereum v3,0.46,0.47,Option 1: 0.8,Option 3: 0.9 (no change)
+Aave,0x13f1266c75cb15b3d9ed7166b160f777a108e5662bf00b6f638c9116c30d1e79,"[ARFC] wstETH and weETH E-Modes and LT/LTV Adjustments on Ethereum, Arbitrum, Base",0.27,0.28,For,Against
+Arbitrum,0x573c74706924ce482080ba44deb77d75e8d6bdb516fbbdee54b78861c1683f1b,ArbitrumDAO Governance Analytics Dashboard,0.49,0.5,For,Against
+Aave,0x59a31a5b09929d09cba2b069f65eeb4db534cc842771b69c7f38f5a905771c74,[ARFC] Gauntlet USDC.e Supply and Borrow Cap Recommendation on Optimism Aave v3,0.23,0.24,YAE,NAY
+Uniswap,0x6175261050aeccdd3d541cb4eb2b58c9fde747bfda509896586df5a62e1295d4,[Temp Check] Saga Uniswap v3 Liquidity Incentives,0.07,0.08,For $250k,Against
+Arbitrum,0x6709edbc057b630e80c8bd6dcd4bb5a159256a03a1aaf8e8c25bb3f523fe52a0,LOGX STIP Proposal - Round 1,0.79,0.8,Against,Abstain
+Uniswap,0x675c9697cc6c8d1cab27e1cffab3fdc7740b3e978eb37d8b6dcce76d1726670f,[Temp Check] Analytics Hub for Uniswap’s Revitalization and Growth Program,0.54,0.55,For,Abstain
+Uniswap,0x738fbd583c272b91322c4fae5d692387001445069398ce52b7cdc5c9a16105d6,[Temperature Check]: Invest in Ekubo Protocol,0.39,0.4,No change,Invest in Ekubo Protocol
+ENS,0xa0b1bfadf6853b5b0d59d3c4d73c434fc6389339887d05de805361372eb17c3a,[EP5.10][Social] Confirming the ENS DAO Security Council Members,0.25,0.26,For,Abstain
+Arbitrum,0xa220a80bf17a91c1c67b2c9de430ba0349c5122413644e1df49d34d19c1413bb,Pilot Stage – Treasury Backed Vaults research and development,0.26,0.27,For,Against 
+Uniswap,0xb471984c1daef6742be4d4983339af7ad140c3dfcfc883508fd975f5abe0e8c9,Making Protocol Fees Operational: Fee options for V3,0.31,0.32,1/6,1/5
+Uniswap,0xb471984c1daef6742be4d4983339af7ad140c3dfcfc883508fd975f5abe0e8c9,Making Protocol Fees Operational: Fee options for V3,0.39,0.4,1/5,No Fee
+Aave,0xb4c756ac701b5cbc0ec2d832652e4f1c820aa40f7d9be18eb81f87080a52c5f1,[ARC] Community Risk Preference on Aave V3 Borrow/Supply Caps,0.56,0.57,Conservative only for small mkts,Aggressive
+Arbitrum,0xb761aeef86e9c7a12a7c7326f28cb10bd0d9d94a83041624dc5d03628c3f5c94,[Pyth Network] Arbitrum LTIPP Extension Request,0.44,0.45,For,Against
+Arbitrum,0xb9e775ba4f1fa8cdc8e45c342428c3dabff7f19ce7b8cc4bde7cc6c8e542d963,[Temperature Check] Should we try a Delegate Incentive Program like the Arbitrum Triple Dip?,0.27,0.28,For,Against
+Uniswap,0xcc41f669e5b4a92bc47b02d09847c1d4ba9ed4bd9c4dc0635190c974083482a6,Temperature Check - [Issue a Visa Card with Uniswap Logo ] ,0.28,0.29,For,Against
+Arbitrum,0xe41fa9b0999dbd9276f7e4474e575883717020128b80dc6bd27b75ba5bd6420c,[Non-Constitutional] Arbitrum Token Swap Pilot Program,0.23,0.24,For,Against
+Aave,0xf6bc25809a931910ea490b86b3c847dc30e09fc0d278ebf0bcdd48f4868e35c1,"[ARC] E-Mode Parameter Changes for V3 Avalanche, Optimism, Polygon, and Arbitrum ",0.16,0.17,Option 1,Option 3
+Aave,0xf6bc25809a931910ea490b86b3c847dc30e09fc0d278ebf0bcdd48f4868e35c1,"[ARC] E-Mode Parameter Changes for V3 Avalanche, Optimism, Polygon, and Arbitrum ",0.51,0.52,Option 3,Option 1A
+Aave,0xf6bc25809a931910ea490b86b3c847dc30e09fc0d278ebf0bcdd48f4868e35c1,"[ARC] E-Mode Parameter Changes for V3 Avalanche, Optimism, Polygon, and Arbitrum ",0.86,0.87,Option 1A,Nay 
+Arbitrum,0xfa78979a7afa0b0df5c885ebf3a0d46c3676152c6c95b482ed9e91c2ed2dcca5,Domain Allocator Election for the New Protocol Ideas Domain,0.77,0.78,Matt (StableLabs),Jojo
+Uniswap,0xfd3d3807bd2a6eda1327c311b83de235061d39ff1bdfb616c9f9b0d367c3ac2c,Optimism-Uniswap LM Program: Update to LM Managers,0.46,0.47,add Overnight Finance,add DeFiEdge

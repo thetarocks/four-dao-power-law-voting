@@ -1,0 +1,4 @@
+model,reversal_coefficient_log10,threshold_multiplier
+Unadjusted,-2.671647812599328,0.0021298655421140666
+DAO fixed effects,-2.408535919416032,0.0039035889555949057
+DAO + turnout + baseline Gini,-2.2441158323774775,0.0057001222181870415

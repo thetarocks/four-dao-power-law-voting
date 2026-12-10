@@ -1,0 +1,12 @@
+{
+  "start_utc": "2023-01-01",
+  "end_utc_exclusive": "2026-01-01",
+  "minimum_votes": 100,
+  "sample_size_per_dao": 30,
+  "seed": 20261210,
+  "eligible_ballot_types": [
+    "basic",
+    "single-choice"
+  ],
+  "original_arbitrum_sample_excluded": true
+}

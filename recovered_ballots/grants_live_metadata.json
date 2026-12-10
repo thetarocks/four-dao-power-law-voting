@@ -1,0 +1,20 @@
+{
+  "id": "0xa0e14b85197d73e825ac30f72b7d895d644ed06159a32a578f4efe47a2739b2f",
+  "title": "[Non-Constitutional] Fund the Arbitrum Grants Framework Proposal Milestone 1",
+  "type": "basic",
+  "votes": 49531,
+  "scores": [
+    53146424.65610952,
+    46959029.86642403,
+    606267.4958540833
+  ],
+  "scores_total": 100711722.01838684,
+  "start": 1688666400,
+  "end": 1689271200,
+  "state": "closed",
+  "choices": [
+    "For",
+    "Against",
+    "Abstain"
+  ]
+}

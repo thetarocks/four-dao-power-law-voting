@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+*.aux
+*.log
+*.out
+*.synctex.gz
+.env
+**/recovered_ballots/0x*.csv
+cross_dao/economic_constraints/attacker_candidates.csv
+cross_dao/eligible_proposals.json
+cross_dao/sampling_audit/independent_pool.json

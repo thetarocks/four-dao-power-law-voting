@@ -1,0 +1,5 @@
+dao,previous_eligible,recovered_eligible,newly_found,previously_present_only,metadata_changed,selected_proposals,selected_missing,pool_matches
+Arbitrum,342,342,0,0,0,30,0,True
+Uniswap,94,94,0,0,0,30,0,True
+Aave,696,696,0,0,0,30,0,True
+ENS,23,23,0,0,0,23,0,True

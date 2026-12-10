@@ -1,0 +1,5 @@
+dao,space,status,retrieved_proposals,eligible_proposals,selected_proposals,expected_ballots
+Arbitrum,arbitrumfoundation.eth,retrieved,425,342,30,319413
+Uniswap,uniswapgovernance.eth,retrieved,200,94,30,63310
+Aave,aavedao.eth,retrieved,800,696,30,186992
+ENS,ens.eth,retrieved,100,23,23,10459

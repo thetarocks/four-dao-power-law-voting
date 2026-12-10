@@ -1,0 +1,2992 @@
+[
+  {
+    "id": "0x580acd1ad98615f4d81d5e51d245957fd381c36ce305d0c20e0f573bce482e3c",
+    "title": "Prime LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 8019,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      167154508.1599763,
+      59788.47550100508,
+      4747603.970670937
+    ],
+    "scores_total": 171961900.60614783,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712614294,
+    "snapshot": 199013180,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x54aef9378fdb7addaa3b0ec0fbeb7884b4652cff4023abec69f2ac4ac6babdc0",
+    "title": "Angle Protocol STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 18064,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      165649453.98325768,
+      3336034.22766931,
+      28349137.95481736
+    ],
+    "scores_total": 197334626.16574457,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696553658,
+    "snapshot": 137920207,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x9a4800da3ebd6792a59f02d70467fc6ae158ec2d3d1d941cf095a54cb7c7f0d5",
+    "title": "AIP: Funds to bootstrap the first BoLD validator - Operational cost sentiment.",
+    "type": "basic",
+    "votes": 7521,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      150954394.3007997,
+      2942338.443567221,
+      542517.761703074
+    ],
+    "scores_total": 154439250.50606948,
+    "start": 1717697906,
+    "end": 1718302706,
+    "created": 1717697907,
+    "snapshot": 219088635,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x573c74706924ce482080ba44deb77d75e8d6bdb516fbbdee54b78861c1683f1b",
+    "title": "ArbitrumDAO Governance Analytics Dashboard",
+    "type": "basic",
+    "votes": 4042,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      36617662.10781819,
+      117249695.8998349,
+      2310097.8778801216
+    ],
+    "scores_total": 156177455.8855337,
+    "start": 1723156952,
+    "end": 1723761752,
+    "created": 1723156953,
+    "snapshot": 240863417,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x0aca1e2dd1d7ac5f6b687fe68fc8ed11affbb0ea261511736cc50498d55006a2",
+    "title": "Wormhole STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 17890,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      80226198.61675099,
+      53494576.46512055,
+      7604085.97360648
+    ],
+    "scores_total": 141324861.0554794,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696553668,
+    "snapshot": 137920223,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x107fc8aecc6054725266830cd9097b7ff71f632c708c5ca39e58c5be88f46f14",
+    "title": "[Non-consitutional] User Research: Why build on Arbitrum?",
+    "type": "single-choice",
+    "votes": 5101,
+    "choices": [
+      "Researching within Arbitrum only",
+      "Arbitrum + 2 others (SOL + OP)",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      23493880.533866968,
+      19703210.2197705,
+      84768928.34685881,
+      2445880.778548268
+    ],
+    "scores_total": 130411899.87904464,
+    "start": 1732848807,
+    "end": 1733453607,
+    "created": 1732848807,
+    "snapshot": 279393868,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xfa78979a7afa0b0df5c885ebf3a0d46c3676152c6c95b482ed9e91c2ed2dcca5",
+    "title": "Domain Allocator Election for the New Protocol Ideas Domain",
+    "type": "single-choice",
+    "votes": 48444,
+    "choices": [
+      "Jojo",
+      "Ceazor",
+      "Matt (StableLabs)",
+      "McFly",
+      "Blocktools",
+      "Marc (Blockshard)",
+      "Zer8",
+      "Jonas",
+      "Apoorv Anand"
+    ],
+    "scores": [
+      57964352.892102234,
+      1004403.6875868916,
+      45147948.328126274,
+      745270.2606302015,
+      189100.0387321559,
+      255592.53153481704,
+      114897.89931475864,
+      139801.7813851954,
+      109112.54888953811
+    ],
+    "scores_total": 105670479.96830286,
+    "start": 1694022494,
+    "end": 1694627294,
+    "created": 1694022495,
+    "snapshot": 128643808,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xf293783f9d56bcc0524ed3e0a84ef8aa9b2aa7688a245d4c8055ede8a1b4e2e6",
+    "title": "Artichoke Protocol STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 18293,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1287762.1100575663,
+      80313809.35285956,
+      32964331.98679252
+    ],
+    "scores_total": 114565903.4497114,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696553748,
+    "snapshot": 137920506,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xe41fa9b0999dbd9276f7e4474e575883717020128b80dc6bd27b75ba5bd6420c",
+    "title": "[Non-Constitutional] Arbitrum Token Swap Pilot Program",
+    "type": "basic",
+    "votes": 4552,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      15192622.774487546,
+      108089883.92829612,
+      32198361.61647335
+    ],
+    "scores_total": 155480868.31925708,
+    "start": 1729184400,
+    "end": 1729789200,
+    "created": 1729183326,
+    "snapshot": 264814680,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x95a85f5d3d82215793ba9771ff06610d2ba9e2eaf58cdba904d7a9cb5b8bdc94",
+    "title": "Consolidate Idle USDC to the ATMC\u2019s Stablecoin Balance",
+    "type": "basic",
+    "votes": 3312,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      173946614.40768936,
+      30284.231970744073,
+      16083660.174080856
+    ],
+    "scores_total": 190060558.81374085,
+    "start": 1753376400,
+    "end": 1753981200,
+    "created": 1753373672,
+    "snapshot": 361124017,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xc82f0b696e51e721a64a89af66654ea9e313ed29f4de0ed23e338418333fd61e",
+    "title": "Pilot Phase: M&A for Arbitrum DAO",
+    "type": "basic",
+    "votes": 7529,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      125621077.30898155,
+      117214.46245046484,
+      21717.399203627352
+    ],
+    "scores_total": 125760009.17063572,
+    "start": 1715181428,
+    "end": 1715786228,
+    "created": 1715181428,
+    "snapshot": 209160760,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x29dd01ffe47f08352a79e5b8aab35d3cf8ba5bc60710fedeea821df181afcb23",
+    "title": "Perpie LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 6883,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      170650132.37929496,
+      45890.51350774193,
+      547205.3687445368
+    ],
+    "scores_total": 171243228.26154682,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712613953,
+    "snapshot": 199011809,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x6bf2549bfe0699347d2ceb556339d3c4f9b1ccda71e954cf12decd5a438b82ed",
+    "title": "Camelot STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 24273,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      201422583.56452307,
+      2407261.9013346126,
+      1299641.86386011
+    ],
+    "scores_total": 205129487.32971784,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696554112,
+    "snapshot": 137921866,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xe968af3f6b06d386958e513c2285f72f7172aabd2661311a485270bab3b1c7db",
+    "title": "Funding Gas Rebate and Trading Competition Program to Amplify Arbitrum\u2019s Ecosystem Growth ",
+    "type": "single-choice",
+    "votes": 38359,
+    "choices": [
+      "Fund (1.5m arb)",
+      "Do Not Fund"
+    ],
+    "scores": [
+      13784562.713559736,
+      132369775.51088984
+    ],
+    "scores_total": 146154338.22444996,
+    "start": 1699724106,
+    "end": 1700328906,
+    "created": 1699724107,
+    "snapshot": 149430525,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x65b2b835f03bc18aa401b88702145e6b7686e8d7ddddfd956837251f8a7a7da1",
+    "title": "Updating the OpCo Foundation\u2019s Operational Capability",
+    "type": "basic",
+    "votes": 3300,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      165023477.147698,
+      4343632.36409645,
+      24812682.201693974
+    ],
+    "scores_total": 194179791.71348834,
+    "start": 1749739388,
+    "end": 1750344188,
+    "created": 1749739388,
+    "snapshot": 346604790,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x424630fddf38a4fb1cd2f200cdb3b02089a918ff60c22e5d759f4de3e64d3b03",
+    "title": "Layer3 LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 6020,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      168821003.7512632,
+      94170.065292679,
+      396221.0716300032
+    ],
+    "scores_total": 169311394.8881856,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712607419,
+    "snapshot": 198985748,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x72e722e990f6a6863648abbad62db909bfdaf991ddb8a08706551b24ac0b2864",
+    "title": "Steer LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 5177,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      89782365.7596277,
+      15259206.654156558,
+      25872488.204155784
+    ],
+    "scores_total": 130914060.61793987,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712597262,
+    "snapshot": 198945380,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xb9e775ba4f1fa8cdc8e45c342428c3dabff7f19ce7b8cc4bde7cc6c8e542d963",
+    "title": "[Temperature Check] Should we try a Delegate Incentive Program like the Arbitrum Triple Dip?",
+    "type": "basic",
+    "votes": 2416,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      5611129.096538495,
+      136845505.49148348,
+      22235336.86185124
+    ],
+    "scores_total": 164691971.4498732,
+    "start": 1760652660,
+    "end": 1761257460,
+    "created": 1760642711,
+    "snapshot": 390233909,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xdb22a77942eddfea9c826790ac03c3e54a34716c0a9bde846399cffe6046d256",
+    "title": "[CONSTITUTIONAL] Proposal: For Arbitrum DAO to register the Sky Custom Gateway contracts in the Router",
+    "type": "basic",
+    "votes": 3338,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      162432826.65764588,
+      32670.32256414078,
+      19304934.966567468
+    ],
+    "scores_total": 181770431.9467774,
+    "start": 1742495400,
+    "end": 1743100200,
+    "created": 1742494122,
+    "snapshot": 317746456,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x04c5984e2e2b8270a793bfb1bbe35c2c8a360429e2e1a5e72a3917215c51144d",
+    "title": "Partner with ETH Bucharest 2025",
+    "type": "single-choice",
+    "votes": 3804,
+    "choices": [
+      "FOR, with POAP - $69,300",
+      "FOR, without POAP - $55,800",
+      "Abstain",
+      "Against"
+    ],
+    "scores": [
+      18548347.791532885,
+      60513976.77423699,
+      52293137.20738877,
+      24904213.095906872
+    ],
+    "scores_total": 156259674.86906567,
+    "start": 1734031370,
+    "end": 1734636170,
+    "created": 1734031370,
+    "snapshot": 284080421,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xeb044e3bdeba71e74dea02abeab4c33fe4bf5ab9def50082863702d5e2112b93",
+    "title": "[Constitutional] AIP: Remove Cost Cap on Arbitrum Nova",
+    "type": "basic",
+    "votes": 2680,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      179744203.25516754,
+      29777.75419543645,
+      16840858.702062562
+    ],
+    "scores_total": 196614839.71142566,
+    "start": 1750350000,
+    "end": 1750954800,
+    "created": 1750347871,
+    "snapshot": 349029783,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x0e646ace733f4a098ac7036dbadad8465ea65c8e3c485e014501d41b7b439d87",
+    "title": "Proposal to Temporary Extend Delegate Incentive System.",
+    "type": "basic",
+    "votes": 3602,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      124759026.3633511,
+      167804.35758253364,
+      32840186.465912603
+    ],
+    "scores_total": 157767017.18684623,
+    "start": 1723740761,
+    "end": 1724345561,
+    "created": 1723740762,
+    "snapshot": 243181177,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xf2f79ff53fa0db0180cd71703f08d4a5663c623a8cba26adac4a9b8600695a83",
+    "title": "Contrax LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 5176,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      99949748.90364017,
+      20604360.686405443,
+      784609.4216170446
+    ],
+    "scores_total": 121338719.01166266,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712598584,
+    "snapshot": 198950656,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xa2ca8fdbac4c8279db3e641ffc60393aa2bcfdf832bd1734253e3db8c2c001de",
+    "title": "Magpie, Penpie, Radpie, Campie STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 17647,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      126509198.5929638,
+      7446767.36347892,
+      30260490.991594743
+    ],
+    "scores_total": 164216456.94803813,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696553618,
+    "snapshot": 137918815,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x64ae7b7e4670f045588f81fcd4f35822aebaa02c3b4bc459696e55ed73cb5536",
+    "title": "Wombex Finance STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 17433,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      3715861.8729989273,
+      79766435.3967789,
+      36531984.15001624
+    ],
+    "scores_total": 120014281.41979554,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696553564,
+    "snapshot": 137919829,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x6709edbc057b630e80c8bd6dcd4bb5a159256a03a1aaf8e8c25bb3f523fe52a0",
+    "title": "LOGX STIP Proposal - Round 1",
+    "type": "basic",
+    "votes": 16384,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      4380694.825293207,
+      51541962.46136197,
+      64545401.30466197
+    ],
+    "scores_total": 120468058.591319,
+    "start": 1696557600,
+    "end": 1697162400,
+    "created": 1696553147,
+    "snapshot": 137918259,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xb761aeef86e9c7a12a7c7326f28cb10bd0d9d94a83041624dc5d03628c3f5c94",
+    "title": "[Pyth Network] Arbitrum LTIPP Extension Request",
+    "type": "basic",
+    "votes": 3355,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      11741449.111874891,
+      96114921.48477767,
+      27693865.892399862
+    ],
+    "scores_total": 135550236.48905247,
+    "start": 1725534000,
+    "end": 1726138800,
+    "created": 1725496154,
+    "snapshot": 250167488,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x78d6211883318160bb6e44bc3edd4020a83dbac023378771a9b0416fbfe7208b",
+    "title": "Cian LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 5138,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      138515301.68576008,
+      5251694.070710746,
+      10361566.346566062
+    ],
+    "scores_total": 154128562.1030368,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712598413,
+    "snapshot": 198949955,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0xa220a80bf17a91c1c67b2c9de430ba0349c5122413644e1df49d34d19c1413bb",
+    "title": "Pilot Stage \u2013 Treasury Backed Vaults research and development",
+    "type": "basic",
+    "votes": 6571,
+    "choices": [
+      "For",
+      "Against ",
+      "Abstain"
+    ],
+    "scores": [
+      8313096.176379395,
+      124213683.87946074,
+      8024782.986180594
+    ],
+    "scores_total": 140551563.04202116,
+    "start": 1718062477,
+    "end": 1718667277,
+    "created": 1718062477,
+    "snapshot": 220542749,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x6406750c35fa11f50564dbda7fdb96f78399091c942f39a1c53335c554b02d78",
+    "title": "SafePal LTIPP Council Recommended Proposal",
+    "type": "basic",
+    "votes": 5090,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      148294399.0521517,
+      110701.51205296106,
+      897030.6022226097
+    ],
+    "scores_total": 149302131.16642728,
+    "start": 1712620800,
+    "end": 1713225600,
+    "created": 1712597721,
+    "snapshot": 198947213,
+    "space": {
+      "id": "arbitrumfoundation.eth",
+      "name": "Arbitrum DAO"
+    },
+    "dao": "Arbitrum"
+  },
+  {
+    "id": "0x4b362044000714197ab43d5f2155977976dcc7cf1cb28d945e1168ae7ac61f90",
+    "title": "Making Protocol Fees Operational: Asset to be held in the treasury",
+    "type": "single-choice",
+    "votes": 4872,
+    "choices": [
+      "DAI",
+      "USDC",
+      "ETH",
+      "UNI"
+    ],
+    "scores": [
+      2454930.63913833,
+      9013824.202770237,
+      5008791.319117698,
+      11524.449203692784
+    ],
+    "scores_total": 16489070.610229887,
+    "start": 1685035035,
+    "end": 1685639700,
+    "created": 1685035040,
+    "snapshot": 17337582,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xe7274e00eb2a084cdc3b7510a8b40aa303ac2d7944e9706ad090c974c76e71bf",
+    "title": "[Temp Check] Onboard Uniswap to Sei",
+    "type": "single-choice",
+    "votes": 797,
+    "choices": [
+      "Incentivize $250k",
+      "Incentivize $500k",
+      "Incentivize $750k",
+      "Incentivize $1M",
+      "Deploy without incentives",
+      "Veto this deployment altogether"
+    ],
+    "scores": [
+      1292.9664557211618,
+      23934262.52045849,
+      106.41352348804296,
+      108.49429687075715,
+      5564540.841851387,
+      12.056720378425752
+    ],
+    "scores_total": 29500323.293306336,
+    "start": 1712175361,
+    "end": 1712606940,
+    "created": 1712175361,
+    "snapshot": 19577562,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x46fef087a43555e156db287d370151a76e19e1e2cd7d36f442409987f93d4215",
+    "title": "[Temp Check/Revised] Treasury Delegation Round 2",
+    "type": "basic",
+    "votes": 272,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      20986110.585312188,
+      263908.74014171935,
+      16268525.60211095
+    ],
+    "scores_total": 37518544.927564874,
+    "start": 1745511662,
+    "end": 1745943662,
+    "created": 1745511662,
+    "snapshot": 22340015,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x3c55a8685f64078d016a5a69cba3fccc3844692da97fdb3dbe6b31049b8f85ac",
+    "title": "[REDO: Temp Check] Activate 2, 3, 4 bps fee tiers on Uniswap v3 on Base",
+    "type": "basic",
+    "votes": 278,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      27970014.789752062,
+      2503412.018515967,
+      2441165.1051700227
+    ],
+    "scores_total": 32914591.913438056,
+    "start": 1724086140,
+    "end": 1724518140,
+    "created": 1724086140,
+    "snapshot": 20563961,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xad7e3612d11d56b21f0b2274e4ce825163bc1873d0e2ef809a3a98733df992a7",
+    "title": "Activate Uniswap Protocol Governance",
+    "type": "single-choice",
+    "votes": 2485,
+    "choices": [
+      "Yes, upgrade the factory owner",
+      "No, do not upgrade the owner",
+      "Abstain"
+    ],
+    "scores": [
+      54551365.87612756,
+      143.73914324292835,
+      1073.7862628988337
+    ],
+    "scores_total": 54552583.40153371,
+    "start": 1709317800,
+    "end": 1709749800,
+    "created": 1709315773,
+    "snapshot": 19341950,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x6175261050aeccdd3d541cb4eb2b58c9fde747bfda509896586df5a62e1295d4",
+    "title": "[Temp Check] Saga Uniswap v3 Liquidity Incentives",
+    "type": "single-choice",
+    "votes": 335,
+    "choices": [
+      "For $250k",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      13130083.72252858,
+      19446846.13915475,
+      2504613.644872341
+    ],
+    "scores_total": 35081543.50655569,
+    "start": 1741807836,
+    "end": 1742239836,
+    "created": 1741807836,
+    "snapshot": 22032880,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x5edf7f0dccce2bbd3be792c5b9dd23f15f6dc66117510ef67ef0d3951373b504",
+    "title": "Grow Uniswap on Plasma",
+    "type": "single-choice",
+    "votes": 161,
+    "choices": [
+      "Allocate $250k",
+      "Don\u2019t Allocate",
+      "Abstain"
+    ],
+    "scores": [
+      20142589.47044313,
+      257516.5873790791,
+      14.381920926482334
+    ],
+    "scores_total": 20400120.439743135,
+    "start": 1759845948,
+    "end": 1760277948,
+    "created": 1759845949,
+    "snapshot": 23526358,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x011e2297060cd82da866185392a54f506118cbece76c88c1e2a02fac4cd75893",
+    "title": "[Temperature Check] Deploy Friendly Fork of Uniswap V3; ZERO Protocol on Polygon zkEVM",
+    "type": "basic",
+    "votes": 3251,
+    "choices": [
+      "Yes",
+      "No",
+      "Abstain"
+    ],
+    "scores": [
+      15408242.38403978,
+      362.485329881378,
+      1080.0618515804815
+    ],
+    "scores_total": 15409684.93122122,
+    "start": 1693514511,
+    "end": 1693946280,
+    "created": 1693514512,
+    "snapshot": 18036986,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x0c7b3acc56ad1d276cd4c9338e2ef8ca9e15e8ab3e3a22d395fd34398bda40af",
+    "title": "[Temp Check] Uniswap Delegate Reward Initiative - Cycle 3",
+    "type": "single-choice",
+    "votes": 256,
+    "choices": [
+      "Yes",
+      "No",
+      "Abstain"
+    ],
+    "scores": [
+      33958599.30994165,
+      250039.70617285752,
+      2813798.7633941183
+    ],
+    "scores_total": 37022437.77950864,
+    "start": 1739994178,
+    "end": 1740426178,
+    "created": 1739994178,
+    "snapshot": 21882570,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x58f16ed9e140551bb80d265ea9b958e96c542a7d7afc081610f72506a4f7cb05",
+    "title": "[TEMP CHECK] Scaling V4 and Supporting Unichain",
+    "type": "basic",
+    "votes": 402,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      22881796.67414806,
+      7756104.382958563,
+      2714315.203444164
+    ],
+    "scores_total": 33352216.260550834,
+    "start": 1745952062,
+    "end": 1746384062,
+    "created": 1745952062,
+    "snapshot": 22376561,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x178ac7eb76480798dbb656cbae4a405c3adaad48f9af4ae4c528b2cbd0f6af39",
+    "title": "[Temp] Uni Onboarding Package - Taiko",
+    "type": "single-choice",
+    "votes": 972,
+    "choices": [
+      "$250k",
+      "$500k",
+      "$750k",
+      "$1m",
+      "Abstain",
+      "Against"
+    ],
+    "scores": [
+      15354483.76480203,
+      2500558.2055804143,
+      331.40265776356455,
+      329.03008099544417,
+      405794.9025663327,
+      3336700.0441424535
+    ],
+    "scores_total": 21598197.34982998,
+    "start": 1706576754,
+    "end": 1707008700,
+    "created": 1706576754,
+    "snapshot": 19115929,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x9893a292a4e2425ed9a30de41e1bc92039daac4540a6e3028333a35902e8143c",
+    "title": "[Temp Check] Uniswap Onboarding Package - Manta",
+    "type": "basic",
+    "votes": 693,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      32175893.77428155,
+      74.28118713039356,
+      46309.31614321392
+    ],
+    "scores_total": 32222277.371611897,
+    "start": 1712966495,
+    "end": 1713398220,
+    "created": 1712966496,
+    "snapshot": 19642955,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x372ef8c1a79de2fa00b919070177ed81a914b4a23a3c01d3b4e87dfe9c5e4e82",
+    "title": "[Temperature Check] Lower Onchain Proposal Threshold",
+    "type": "single-choice",
+    "votes": 1399,
+    "choices": [
+      "Lower PT from 2.5M UNI to 1M UNI",
+      "Keep PT at 2.5M UNI",
+      "Abstain"
+    ],
+    "scores": [
+      21120154.783498745,
+      490.1941654784746,
+      394.6140907230759
+    ],
+    "scores_total": 21121039.59175494,
+    "start": 1704755492,
+    "end": 1705187280,
+    "created": 1704755493,
+    "snapshot": 18965455,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x84b5c020421459f753681683cf2489548eea020c4f67bf08ccf05cbcd78caaa7",
+    "title": "[Temp Check] Deploy Uniswap v3 on Zora",
+    "type": "basic",
+    "votes": 1115,
+    "choices": [
+      "Yes",
+      "No",
+      "Abstain"
+    ],
+    "scores": [
+      30873330.73310079,
+      104.29489309727587,
+      1175.8501779256542
+    ],
+    "scores_total": 30874610.878171835,
+    "start": 1706913682,
+    "end": 1707345600,
+    "created": 1706913683,
+    "snapshot": 19143720,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xb471984c1daef6742be4d4983339af7ad140c3dfcfc883508fd975f5abe0e8c9",
+    "title": "Making Protocol Fees Operational: Fee options for V3",
+    "type": "single-choice",
+    "votes": 4660,
+    "choices": [
+      "1/5",
+      "1/6",
+      "1/10",
+      "No Fee"
+    ],
+    "scores": [
+      17222574.240716726,
+      16032.987201358135,
+      5001247.057660326,
+      18434891.012321617
+    ],
+    "scores_total": 40674745.29790035,
+    "start": 1685034341,
+    "end": 1685639100,
+    "created": 1685034351,
+    "snapshot": 17337525,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xcc5e92fac9d5d9c68bb4f2f742e9e6760c75f7c13a44a02aba33c769505fd2c2",
+    "title": "[TEMP CHECK] Uniswap DAO Principles",
+    "type": "basic",
+    "votes": 277,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      30345095.77611473,
+      45.84727393232784,
+      151.10232968955708
+    ],
+    "scores_total": 30345292.725718357,
+    "start": 1733218899,
+    "end": 1733650899,
+    "created": 1733218899,
+    "snapshot": 21321143,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xd457a6cdb9e20002d74c30818b7b35a694af04c627cc7bf6d855d4ece9409333",
+    "title": "[Temp] Uni Onboarding Package - Mantle",
+    "type": "single-choice",
+    "votes": 1094,
+    "choices": [
+      "$250k",
+      "$500k",
+      "$750k",
+      "$1m",
+      "Abstain",
+      "Against"
+    ],
+    "scores": [
+      12510634.537614465,
+      6587784.70627354,
+      267.29281830358076,
+      64.51663433440132,
+      29.170713896267085,
+      2500055.3618698516
+    ],
+    "scores_total": 21598835.585924383,
+    "start": 1706576987,
+    "end": 1707008940,
+    "created": 1706576988,
+    "snapshot": 19115948,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x2a122241d608b92e605e3e2ece355e97c5691ac0448da5653025e2c929628625",
+    "title": "[Temperature Check] Migrate the Celo Uniswap V3 Factory Contract owner from Optics to Wormhole",
+    "type": "basic",
+    "votes": 4215,
+    "choices": [
+      "yes",
+      "no",
+      "abstain"
+    ],
+    "scores": [
+      27046932.505370628,
+      603.6869845927988,
+      229.01401279425627
+    ],
+    "scores_total": 27047765.20636804,
+    "start": 1691427600,
+    "end": 1691859600,
+    "created": 1691417178,
+    "snapshot": 17863539,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x15031b68121659b87a3f5e33c303cd517bcbc003d3f60fc82f1299620475bcab",
+    "title": " [Temperature Check] Enable 1bp Fee Tier for UniswapV3 on Arbitrum",
+    "type": "basic",
+    "votes": 9707,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      38105422.8906633,
+      118.41151823114384,
+      145.10561823546487
+    ],
+    "scores_total": 38105686.40779979,
+    "start": 1675370529,
+    "end": 1675802400,
+    "created": 1675370589,
+    "snapshot": 16543560,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xcc41f669e5b4a92bc47b02d09847c1d4ba9ed4bd9c4dc0635190c974083482a6",
+    "title": "Temperature Check - [Issue a Visa Card with Uniswap Logo ] ",
+    "type": "basic",
+    "votes": 3660,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      25689.310968357404,
+      18119323.002652153,
+      1319060.2056073758
+    ],
+    "scores_total": 19464072.519227825,
+    "start": 1697916203,
+    "end": 1698434520,
+    "created": 1697916204,
+    "snapshot": 18400733,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x738fbd583c272b91322c4fae5d692387001445069398ce52b7cdc5c9a16105d6",
+    "title": "[Temperature Check]: Invest in Ekubo Protocol",
+    "type": "single-choice",
+    "votes": 3582,
+    "choices": [
+      "No change",
+      "Invest in Ekubo Protocol"
+    ],
+    "scores": [
+      11686562.831734162,
+      20616978.80163689
+    ],
+    "scores_total": 32303541.633371137,
+    "start": 1698070011,
+    "end": 1698465540,
+    "created": 1698070012,
+    "snapshot": 18413450,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x58d854c1f2468db6b67baab026cca1329c7bcaa5bf834146aa7563a5b45ad09f",
+    "title": "UNIfication",
+    "type": "basic",
+    "votes": 307,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      63029905.46518786,
+      18.126748201683732,
+      31.272997897974744
+    ],
+    "scores_total": 63029954.86493395,
+    "start": 1763431262,
+    "end": 1763863262,
+    "created": 1763431262,
+    "snapshot": 23822895,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x675c9697cc6c8d1cab27e1cffab3fdc7740b3e978eb37d8b6dcce76d1726670f",
+    "title": "[Temp Check] Analytics Hub for Uniswap\u2019s Revitalization and Growth Program",
+    "type": "basic",
+    "votes": 429,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      11742340.326372672,
+      260886.5784053439,
+      15580044.469406836
+    ],
+    "scores_total": 27583271.37418488,
+    "start": 1746119608,
+    "end": 1746551608,
+    "created": 1746119608,
+    "snapshot": 22390410,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xfd3d3807bd2a6eda1327c311b83de235061d39ff1bdfb616c9f9b0d367c3ac2c",
+    "title": "Optimism-Uniswap LM Program: Update to LM Managers",
+    "type": "single-choice",
+    "votes": 6096,
+    "choices": [
+      "add Overnight Finance",
+      "add DeFiEdge",
+      "add none"
+    ],
+    "scores": [
+      14335.930887314107,
+      2710600.235023828,
+      3556.089172715455
+    ],
+    "scores_total": 2728492.255083876,
+    "start": 1673323818,
+    "end": 1673585940,
+    "created": 1673323821,
+    "snapshot": 16373921,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xbab5cd9d9cc5123ea5da8eb45e321463f1a0fd2543dc17587db1f24099d90dfc",
+    "title": "[Temperature Check] Deploy Uniswap v3 onto Kava EVM Network",
+    "type": "basic",
+    "votes": 4934,
+    "choices": [
+      "Yes",
+      "No"
+    ],
+    "scores": [
+      19830730.53591375,
+      918.3180746342036
+    ],
+    "scores_total": 19831648.853988394,
+    "start": 1678399204,
+    "end": 1678658404,
+    "created": 1678399317,
+    "snapshot": 16793465,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xfbaf8a48bc110a815e6b8cfaaf6c73451cb0c6e5e3d48e10e72893bf95911740",
+    "title": "[TEMP CHECK] Establish Uniswap v4 Licensing Process",
+    "type": "basic",
+    "votes": 257,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      41288828.60179616,
+      31.38257227038029,
+      0.3800000000000003
+    ],
+    "scores_total": 41288860.36436843,
+    "start": 1744362081,
+    "end": 1744794081,
+    "created": 1744362081,
+    "snapshot": 22244664,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xb7218cdbaab203872d4f17d161d84ad04f8b35ab6d8254d6786ca18d9893fe40",
+    "title": "[TEMP CHECK] Scale Uniswap Liquidity on Celo",
+    "type": "basic",
+    "votes": 407,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      34106773.23942752,
+      421896.47325857065,
+      0.366
+    ],
+    "scores_total": 34528670.07868609,
+    "start": 1734489082,
+    "end": 1734921082,
+    "created": 1734489082,
+    "snapshot": 21426442,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x629995d68efbfea149bbd4fdc35cfcacca9bd327e3cbf1382fd6753df583e890",
+    "title": "UAC Renewal S4",
+    "type": "single-choice",
+    "votes": 194,
+    "choices": [
+      "Renew UAC ",
+      "Do Not Renew UAC",
+      "Abstain"
+    ],
+    "scores": [
+      39414799.15333649,
+      3003.0158250553454,
+      1461526.1902967533
+    ],
+    "scores_total": 40879328.359458305,
+    "start": 1745466300,
+    "end": 1745898300,
+    "created": 1745466007,
+    "snapshot": 22336240,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x73021d63f985aba8e42c67165f80c0027a591980a5cc372cda9637bdf2173f95",
+    "title": "[Temperature Check] Deploy Uniswap v3 on Moonbeam (2023)",
+    "type": "basic",
+    "votes": 5472,
+    "choices": [
+      "Yes",
+      "No",
+      "Abstain"
+    ],
+    "scores": [
+      25789134.169008832,
+      168.6901016498255,
+      717.3921734775078
+    ],
+    "scores_total": 25790020.251283962,
+    "start": 1682456376,
+    "end": 1682888340,
+    "created": 1682456523,
+    "snapshot": 17125798,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0xf17f3ca6b3d1aa6d8061a733fc0d627558159e0057f76ddfe056ea492cf56163",
+    "title": "DeFi Education Fund Temp Check",
+    "type": "basic",
+    "votes": 731,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      33064788.25548983,
+      4305053.542450018,
+      5502826.761682001
+    ],
+    "scores_total": 42872668.559621766,
+    "start": 1714439087,
+    "end": 1714870920,
+    "created": 1714439087,
+    "snapshot": 19764717,
+    "space": {
+      "id": "uniswapgovernance.eth",
+      "name": "Uniswap"
+    },
+    "dao": "Uniswap"
+  },
+  {
+    "id": "0x86c62a31e321ecb4118bc000820a6ea989f0f592c2f03f904541247333ab3166",
+    "title": "[ARFC] Framework for ARFC and TEMP CHECK Proposals",
+    "type": "basic",
+    "votes": 13261,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      551801.1155469536,
+      14.252397124062709,
+      52014.61597174633
+    ],
+    "scores_total": 603829.9839158242,
+    "start": 1688374067,
+    "end": 1688633267,
+    "created": 1688287667,
+    "snapshot": 17605230,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x27b21aa2cd21d5e94eb9b9e0232fe875ad45719588ada4b059f67a8834d7408e",
+    "title": "[ARFC] Enhancements in Aave v3 Gnosis Chain Instance",
+    "type": "basic",
+    "votes": 331,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      813367.3157112801,
+      2.410516417021721,
+      4.499620932379555
+    ],
+    "scores_total": 813374.2258486296,
+    "start": 1741805766,
+    "end": 1742064966,
+    "created": 1741719366,
+    "snapshot": 22025549,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xb41600e3f74bfa520549106fee4d21e7f674c5a79fbf1f7ca16947563474a4d7",
+    "title": "[ARFC] sDAI Aave V3 Onboarding",
+    "type": "basic",
+    "votes": 12631,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      398480.8631648964,
+      82471.22931712998,
+      1.7546867955532313
+    ],
+    "scores_total": 480953.8471688254,
+    "start": 1692221688,
+    "end": 1692480888,
+    "created": 1692135288,
+    "snapshot": 17922949,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xbda28d65ca4d64005e6019948ed52d9d62c9e73e356ab1013aa2d4829f40c735",
+    "title": "[ARC] Gauntlet Interest Rate Curve Recommendations for Aave V3 Markets (Feb 2023)",
+    "type": "single-choice",
+    "votes": 10786,
+    "choices": [
+      "YAE",
+      "ABSTAIN",
+      "NAY"
+    ],
+    "scores": [
+      670745.3970761895,
+      739.9983502792306,
+      9.657798039459998
+    ],
+    "scores_total": 671495.0532245083,
+    "start": 1677103200,
+    "end": 1677535200,
+    "created": 1677023309,
+    "snapshot": 16680233,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x22eb6c5cdaf3731d4d6e0f4bb179e4cf6fa87470e87323f373f0bb01baceb9af",
+    "title": "[TEMP CHECK] Aave Chan Initiative 6-Month Budget Proposal",
+    "type": "basic",
+    "votes": 15980,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      458422.41559862543,
+      43.631410250264686,
+      1638.0029648025688
+    ],
+    "scores_total": 460104.0499736784,
+    "start": 1679742000,
+    "end": 1680001200,
+    "created": 1679642179,
+    "snapshot": 16895811,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xf6bc25809a931910ea490b86b3c847dc30e09fc0d278ebf0bcdd48f4868e35c1",
+    "title": "[ARC] E-Mode Parameter Changes for V3 Avalanche, Optimism, Polygon, and Arbitrum ",
+    "type": "single-choice",
+    "votes": 16363,
+    "choices": [
+      "Option 1",
+      "Option 1A",
+      "Option 2",
+      "Option 3",
+      "Option 4",
+      "Abstain",
+      "Nay "
+    ],
+    "scores": [
+      262.4263914637497,
+      203708.7482005499,
+      426.2259582010144,
+      13711.074908433506,
+      10.825837340379666,
+      41.06285909511287,
+      241540.79763483515
+    ],
+    "scores_total": 459701.1617899471,
+    "start": 1679760000,
+    "end": 1680278400,
+    "created": 1679672280,
+    "snapshot": 16898283,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x461571b38365b12ebe39b80d4d9663daa9c7e574cd4bf190ec6fb48dec96371f",
+    "title": "[ARFC] Treasury Management - Tooling Upgrade",
+    "type": "basic",
+    "votes": 2601,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      614095.0168919208,
+      28.358548508877824,
+      85.5846757252062
+    ],
+    "scores_total": 614208.960116155,
+    "start": 1698766152,
+    "end": 1699025352,
+    "created": 1698679752,
+    "snapshot": 18463876,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xfd0cdbf58992759f47e6f5a6c07cbeb2b1a02af1c9ebf7d3099b80c33f53c138",
+    "title": "[ARFC] TUSD Offboarding Plan",
+    "type": "single-choice",
+    "votes": 12624,
+    "choices": [
+      "YAE - Lower LT to 75%",
+      "YAE - Lower LT to 60%",
+      "YAE - Lower LT to 40%",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      784638.8905044901,
+      335.12624490349293,
+      1344.7759252744906,
+      19.184667180817247,
+      12.607416724927532
+    ],
+    "scores_total": 786350.5847585401,
+    "start": 1690291525,
+    "end": 1690550725,
+    "created": 1690205125,
+    "snapshot": 17763235,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xfdf742542138a56e62ec85b9e29beac79ba7c46fc384f9836b306a54891a792b",
+    "title": "[ARFC] Safety Module - Polygon & Avalanche Coverage Update",
+    "type": "basic",
+    "votes": 12873,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      561841.7972570377,
+      35.015094542584926,
+      133.54081295870236
+    ],
+    "scores_total": 562010.3531645399,
+    "start": 1694892954,
+    "end": 1695152154,
+    "created": 1694806554,
+    "snapshot": 18143721,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x353c9f870389ffd8576097355bc3d3ccf90cb290e311cf0b5556cce68f0a7684",
+    "title": "[TEMP CHECK] Deploy GHO Facilitator",
+    "type": "single-choice",
+    "votes": 252,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      874783.1661953185,
+      0,
+      0.13647238194001315
+    ],
+    "scores_total": 874783.3026677003,
+    "start": 1730830322,
+    "end": 1731089522,
+    "created": 1730743922,
+    "snapshot": 21115989,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xb55325cab6b35918810443de265b8cf2f5908acdde935f3e5b57e6625c4615d5",
+    "title": "[ARFC] Onboard tBTC to Aave v3 on Arbitrum",
+    "type": "basic",
+    "votes": 297,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      836225.8078595592,
+      2.362385309445721,
+      0.12492204334283705
+    ],
+    "scores_total": 836228.2951669119,
+    "start": 1741090040,
+    "end": 1741349240,
+    "created": 1741003640,
+    "snapshot": 21966248,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x89c3286743dc99b961d40d948c9507fe1005bc6fedf7e34ffb3d1265e0bc4bff",
+    "title": "[ARFC] TokenLogic Hohmann Transfer",
+    "type": "basic",
+    "votes": 12679,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      599411.6699429578,
+      4.986312441594082,
+      44065.71535172235
+    ],
+    "scores_total": 643482.3716070775,
+    "start": 1697013940,
+    "end": 1697273140,
+    "created": 1696927540,
+    "snapshot": 18318943,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xd33381a83222b33afa8277f86fae5ee46d4e3455ba09dfc091f626e59ecc29ad",
+    "title": "[ARFC] Add ENS to Aave V3 Ethereum ",
+    "type": "basic",
+    "votes": 1646,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      521985.32266616606,
+      9.58634789827456,
+      108600.91638262576
+    ],
+    "scores_total": 630595.8253966896,
+    "start": 1684333800,
+    "end": 1684593000,
+    "created": 1684247127,
+    "snapshot": 17272828,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x5766ada34f3089572896e9f2b4fad17e6856dc4126ca9be3fcef3303bd72bfb0",
+    "title": "[TEMP CHECK] - Whitelist Hashflow Wormhole For V3 Portals",
+    "type": "basic",
+    "votes": 15314,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      560284.3547192481,
+      48.44861145882314,
+      40.940411025535774
+    ],
+    "scores_total": 560373.7437417324,
+    "start": 1678273200,
+    "end": 1678532400,
+    "created": 1678195447,
+    "snapshot": 16776693,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x61f027ea797763c9e01736693570141a27a0a5d4517a6b63d0fd84474e8be995",
+    "title": "[ARFC] Enable LBTC/WBTC liquid E-Mode on Aave v3 Core Instance",
+    "type": "basic",
+    "votes": 278,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      775677.4957901881,
+      2.463580373940606,
+      0.03792794974196546
+    ],
+    "scores_total": 775679.9972985117,
+    "start": 1734681450,
+    "end": 1734940650,
+    "created": 1734595050,
+    "snapshot": 21435217,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x59a31a5b09929d09cba2b069f65eeb4db534cc842771b69c7f38f5a905771c74",
+    "title": "[ARFC] Gauntlet USDC.e Supply and Borrow Cap Recommendation on Optimism Aave v3",
+    "type": "basic",
+    "votes": 1292,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      22882.441282306103,
+      500419.279546192,
+      1261.061476330538
+    ],
+    "scores_total": 524562.7823048286,
+    "start": 1706128678,
+    "end": 1706387878,
+    "created": 1706042278,
+    "snapshot": 19071785,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x378249e1170bb2021a949b3101aa58ada9e9d9c8d975076d0d6bb725d122275e",
+    "title": "[ARFC-Addendum] Update Merit for Round  41 -  Adding\u00a0OKX",
+    "type": "basic",
+    "votes": 122,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      499087.7416288828,
+      0.01527694405219548,
+      0
+    ],
+    "scores_total": 499087.75690582686,
+    "start": 1765464058,
+    "end": 1765723258,
+    "created": 1765377658,
+    "snapshot": 23982963,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x058f8e69b69a27495ee9796fc6952326d94eb24fe0071050db166d5d5e1da242",
+    "title": "[TEMP CHECK] Add ARB to Arbitrum Aave v3",
+    "type": "basic",
+    "votes": 2470,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      550323.7745898585,
+      8.787951833705728,
+      82512.18518122609
+    ],
+    "scores_total": 632844.7477229182,
+    "start": 1684371780,
+    "end": 1684803780,
+    "created": 1684285509,
+    "snapshot": 17275987,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x77d0f79418b1c9ea3560154f4650372470a9e3da12c3a5ca3ca3d565f1112c5a",
+    "title": "[ARFC] Framework for Instances and Friendly Forks",
+    "type": "basic",
+    "votes": 204,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      836649.6509491504,
+      0.06630016657230506,
+      9.8235705072333e-05
+    ],
+    "scores_total": 836649.7173475527,
+    "start": 1730972787,
+    "end": 1731231987,
+    "created": 1730886387,
+    "snapshot": 21127799,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xf6aaa50a6a76f44df9cfbbb760ca80878854dd16d88b16a3fc0f5fa6920741f0",
+    "title": "[ARFC] Deprecation of Small-cap Stablecoins on V2 Ethereum",
+    "type": "basic",
+    "votes": 548,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      685950.5980374255,
+      2.255334534088801,
+      0.3006168269402888
+    ],
+    "scores_total": 685953.1539887867,
+    "start": 1714742607,
+    "end": 1715001807,
+    "created": 1714656207,
+    "snapshot": 19782703,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xc1b6d0d390a2dabf81206f592f740c69163dd028dcb0f50182d0ad3a50e744b0",
+    "title": "[ARFC] Onboard USDe to Aave V3 on Ethereum ",
+    "type": "basic",
+    "votes": 432,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      678840.1321968441,
+      1.865504565517684,
+      259.193176064879
+    ],
+    "scores_total": 679101.1908774746,
+    "start": 1716048202,
+    "end": 1716307402,
+    "created": 1715961802,
+    "snapshot": 19890754,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xb4c756ac701b5cbc0ec2d832652e4f1c820aa40f7d9be18eb81f87080a52c5f1",
+    "title": "[ARC] Community Risk Preference on Aave V3 Borrow/Supply Caps",
+    "type": "single-choice",
+    "votes": 10119,
+    "choices": [
+      "Conservative",
+      "Aggressive",
+      "Conservative only for small mkts",
+      "Abstain",
+      "Nay"
+    ],
+    "scores": [
+      1748.2065327634698,
+      492177.8999821013,
+      305646.84600832686,
+      45.70497450940591,
+      160.37673333052916
+    ],
+    "scores_total": 799779.0342309871,
+    "start": 1676498400,
+    "end": 1677016800,
+    "created": 1676407522,
+    "snapshot": 16629442,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xe0579b1efa1f26237104632f4ccddac0158866a18061b27a634634fa9d31e250",
+    "title": "[ARFC] Set osETH & SWISE Emission Admin to StakeWise",
+    "type": "basic",
+    "votes": 1956,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      661391.88833491,
+      5.304537766760525,
+      0.9856615206029892
+    ],
+    "scores_total": 661398.1785341975,
+    "start": 1707993296,
+    "end": 1708252496,
+    "created": 1707906896,
+    "snapshot": 19225663,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x7568e17d2d7078686255a8fadf563e1f072abae0b79188a5b5b76852a6ebd63f",
+    "title": "[ARFC] Chaos Labs Risk Parameter Updates - Aave V3 Optimism - 2023.08.13 ",
+    "type": "basic",
+    "votes": 14238,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      518170.2777729334,
+      2.604551722865011,
+      1534.4575127965034
+    ],
+    "scores_total": 519707.33983745356,
+    "start": 1692805307,
+    "end": 1693064507,
+    "created": 1692718907,
+    "snapshot": 17971205,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x13f1266c75cb15b3d9ed7166b160f777a108e5662bf00b6f638c9116c30d1e79",
+    "title": "[ARFC] wstETH and weETH E-Modes and LT/LTV Adjustments on Ethereum, Arbitrum, Base",
+    "type": "basic",
+    "votes": 364,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      43471.63178187868,
+      545462.5942413211,
+      0.3271193971654108
+    ],
+    "scores_total": 588934.5531425964,
+    "start": 1742797719,
+    "end": 1743056919,
+    "created": 1742711319,
+    "snapshot": 22107797,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0xfdd5f215f845ec1733f07997160864af31d6fb5347dc868684476ef42494f0b8",
+    "title": "[TEMP CHECK]  Onboard OpenBlock as Aave Risk Service Provider",
+    "type": "basic",
+    "votes": 583,
+    "choices": [
+      "YAE",
+      "NAY",
+      "ABSTAIN"
+    ],
+    "scores": [
+      427272.1754885813,
+      189644.78777534363,
+      8.551277818122642
+    ],
+    "scores_total": 616925.5145417437,
+    "start": 1712242273,
+    "end": 1712501473,
+    "created": 1712155873,
+    "snapshot": 19575946,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x34b6cf5bc9c8a0525c5b32d4ce2ca2ccfce39d15bd0aba5cab46a4e9e78f3ea8",
+    "title": "[ARFC] - Chaos Labs Engagement Amendment",
+    "type": "basic",
+    "votes": 456,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      717804.2352765313,
+      1222.609039875422,
+      23.76831900626658
+    ],
+    "scores_total": 719050.6126354127,
+    "start": 1713277979,
+    "end": 1713537179,
+    "created": 1713191579,
+    "snapshot": 19661521,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x900027a0dc30946b463ce8e57a8901b5fc1158546b4d00acae4d2d823d8de732",
+    "title": "[TEMP CHECK] Onboard SCR to Aave V3 Scroll Instance",
+    "type": "single-choice",
+    "votes": 193,
+    "choices": [
+      "YAE",
+      "NAE",
+      "ABSTAIN"
+    ],
+    "scores": [
+      611926.898358961,
+      440.68084355288926,
+      163844.2562516416
+    ],
+    "scores_total": 776211.8354541557,
+    "start": 1730190967,
+    "end": 1730450167,
+    "created": 1730104567,
+    "snapshot": 21062969,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x112aaa499108a4f0eca0caebf90060d32d97cba877cf095473da8ff0822f30fb",
+    "title": "[ARFC] Gauntlet recommendation for WETH Uopt on Ethereum v3",
+    "type": "single-choice",
+    "votes": 12647,
+    "choices": [
+      "Option 1: 0.8",
+      "Option 2: 0.85",
+      "Option 3: 0.9 (no change)",
+      "Abstain"
+    ],
+    "scores": [
+      195098.2463841061,
+      146876.18050926249,
+      373177.226293602,
+      69.62160530641651
+    ],
+    "scores_total": 715221.2747922441,
+    "start": 1694613044,
+    "end": 1694872244,
+    "created": 1694526644,
+    "snapshot": 18120650,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x5aff6836eb2e2e7a664ab996a75e115dc1d2362d32bd4b1a3d8d68b1833db702",
+    "title": "[ARFC] - Chaos Labs Risk Parameter Updates - Aave V3 Ethereum - 2023.08.25",
+    "type": "basic",
+    "votes": 13452,
+    "choices": [
+      "YAE",
+      "NAY",
+      "Abstain"
+    ],
+    "scores": [
+      641870.6851818967,
+      24.5492215570002,
+      8.644579771313442
+    ],
+    "scores_total": 641903.8789832246,
+    "start": 1693508279,
+    "end": 1693767479,
+    "created": 1693421879,
+    "snapshot": 18029338,
+    "space": {
+      "id": "aavedao.eth",
+      "name": "Aave DAO"
+    },
+    "dao": "Aave"
+  },
+  {
+    "id": "0x2c07add832383dc6900077406b4241a34dc4923ba209e2d07d1a4243a18fcdef",
+    "title": "[6.6.2] [Social] April Funding Request - ENS Public Goods Working Group Term 6",
+    "type": "basic",
+    "votes": 173,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1492560.8372845452,
+      0,
+      1.0330023344766626
+    ],
+    "scores_total": 1492561.8702868796,
+    "start": 1744841373,
+    "end": 1745273373,
+    "created": 1744841373,
+    "snapshot": 22284442,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xa0b1bfadf6853b5b0d59d3c4d73c434fc6389339887d05de805361372eb17c3a",
+    "title": "[EP5.10][Social] Confirming the ENS DAO Security Council Members",
+    "type": "basic",
+    "votes": 141,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      277058.4908586341,
+      4.7215444833108124,
+      1116888.555363719
+    ],
+    "scores_total": 1393951.7677668366,
+    "start": 1718582400,
+    "end": 1719014400,
+    "created": 1718580516,
+    "snapshot": 20107622,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x8e3c8812bd52d1760eb2bbf8dc603d68860741f80d489dc051017e863151a242",
+    "title": "[EP4.10] [Social] Proposal: Transfer ENS Root Key Ownership to the ENS DAO",
+    "type": "basic",
+    "votes": 352,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1852910.6445998647,
+      2.7453672448894455,
+      13.98585177303654
+    ],
+    "scores_total": 1852927.375818883,
+    "start": 1702206948,
+    "end": 1702638948,
+    "created": 1702206949,
+    "snapshot": 18755440,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xf0c3a2fe4bd085ea74a072cafb830aaadb4830b557a3d122eab36058a17c1860",
+    "title": "[EP 6.4] [Social] Service Provider Season 2 Vote Amendment Proposal",
+    "type": "basic",
+    "votes": 156,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      916886.839338981,
+      632185.5389550199,
+      4132.855653773234
+    ],
+    "scores_total": 1553205.2339477753,
+    "start": 1744540200,
+    "end": 1744972200,
+    "created": 1744540065,
+    "snapshot": 22259446,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x5c0d103911aaaa64ee33fc35aa30bffd7c1ca04ac2df85fb274414732c45a6f9",
+    "title": "[4.4.2] [Social] Funding Request: ENS Meta-Goverance Working Group",
+    "type": "basic",
+    "votes": 801,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1277670.1303864308,
+      283976.3093379604,
+      49.11248852036336
+    ],
+    "scores_total": 1561695.5522129152,
+    "start": 1697817600,
+    "end": 1698249600,
+    "created": 1697744095,
+    "snapshot": 18386494,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x60c95ab69a427ce263f4c3c950df8da1134e96a3e76d139c8dac366271009530",
+    "title": "[EP 6.5] [Social] Service Provider Season 2 Vote Amendment Proposal II",
+    "type": "basic",
+    "votes": 161,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1157128.243823934,
+      307248.7071736542,
+      10605.840417153298
+    ],
+    "scores_total": 1474982.7914147412,
+    "start": 1744547479,
+    "end": 1744979479,
+    "created": 1744547479,
+    "snapshot": 22260061,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x0a7bec3cd182dadbd043e77cf7a610a6e33c5228fabe407cb89c632b578b83a9",
+    "title": "[4.4.3] [Social] Funding Request: Public Goods Working Group",
+    "type": "basic",
+    "votes": 842,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1562140.0133212616,
+      5.312544538027362,
+      4.044256223616505
+    ],
+    "scores_total": 1562149.3701220239,
+    "start": 1697817600,
+    "end": 1698249600,
+    "created": 1697745923,
+    "snapshot": 18386639,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xd7eff781be059513b5cd64d79e709abbbc653944c9a8c621dc051e7b42a405cb",
+    "title": "[3.1.2] [Social] Q1/Q2 2023 Funding Request: MetaGov Working Group",
+    "type": "basic",
+    "votes": 1208,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1669809.772442635,
+      178.1236244487948,
+      166.3229774264753
+    ],
+    "scores_total": 1670154.2190445098,
+    "start": 1674662700,
+    "end": 1675094700,
+    "created": 1674604360,
+    "snapshot": 16480068,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x5788bf0f52ce82a1d3f7750a80f3001671ded49e4e0239dbbafd154275c78f8b",
+    "title": "[EP3.1.1] [Social] Q1/Q2 2023 Funding Request: ENS Ecosystem Working Group",
+    "type": "basic",
+    "votes": 1206,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1449464.357370927,
+      208582.37800232257,
+      13640.353424125842
+    ],
+    "scores_total": 1671687.0887973753,
+    "start": 1674662400,
+    "end": 1675094400,
+    "created": 1674602900,
+    "snapshot": 16479947,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xbc44d9714ee818da49c25998cabdbe745f939fef74923255c3571a00e8977e5d",
+    "title": "[6.25] [Social] Replace the Working Groups with the ENS Admin Panel",
+    "type": "basic",
+    "votes": 109,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      610998.8434521807,
+      1530672.9866961795,
+      4125.078082583928
+    ],
+    "scores_total": 2145796.9082309445,
+    "start": 1764369874,
+    "end": 1764801874,
+    "created": 1764369874,
+    "snapshot": 23900221,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x41b3509b88e15677aa15680f48278517f794822fb9a79b9c621def53f1866be7",
+    "title": "[3.1.3] [Social] Q1/Q2 2023 Funding Request: Public Goods Working Group",
+    "type": "basic",
+    "votes": 1244,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1669864.55343994,
+      125.70276151147682,
+      194.81741689696787
+    ],
+    "scores_total": 1670185.0736183485,
+    "start": 1674663000,
+    "end": 1675095000,
+    "created": 1674607906,
+    "snapshot": 16480359,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x3c6b192eb2e990d74125d82ef886a1ec9e7373f4f768ed5b4adc23a03c26d649",
+    "title": "[EP3.6] [Social] Election of new ENS Foundation director",
+    "type": "single-choice",
+    "votes": 900,
+    "choices": [
+      "Sean Murray",
+      "Alex Van de Sande",
+      "None of the above",
+      "Abstain"
+    ],
+    "scores": [
+      3361.0567981216054,
+      1693977.2082720858,
+      78.00343667319832,
+      226510.2005602107
+    ],
+    "scores_total": 1923926.4690670923,
+    "start": 1682931600,
+    "end": 1683363600,
+    "created": 1682931300,
+    "snapshot": 17164919,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x1f328fd1fda5f3cabfdace3e521403def7ad41b0b0582e27334c135cd23c511d",
+    "title": "[5.8][Social] ENS Steward Vesting Proposal",
+    "type": "basic",
+    "votes": 291,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      797761.0609128845,
+      149723.59201345587,
+      410007.3606961751
+    ],
+    "scores_total": 1357492.013622515,
+    "start": 1714866218,
+    "end": 1715298218,
+    "created": 1714866219,
+    "snapshot": 19800092,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x12a2abca291496c7e990d099240b4c995099dc0fb85767e04f22b9496e953799",
+    "title": "[4.4.1] [Social] Funding Request: ENS Ecosystem Working Group",
+    "type": "basic",
+    "votes": 793,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1561994.8008851164,
+      2.574294922565948,
+      23.620189661965806
+    ],
+    "scores_total": 1562020.9953697012,
+    "start": 1697817600,
+    "end": 1698249600,
+    "created": 1697743612,
+    "snapshot": 18386435,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xd3437f1c9ece8a309da116be5bffaf31fa40df5361e04e43f9c913970a8746ee",
+    "title": "[5.4.2] [Social] Funding Request: ENS Public Goods Working Group Term 5 (Q1/Q2)",
+    "type": "basic",
+    "votes": 258,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1282622.34597494,
+      13518.142139522875,
+      144153.71346461287
+    ],
+    "scores_total": 1440294.2015790758,
+    "start": 1710364018,
+    "end": 1710796018,
+    "created": 1710364019,
+    "snapshot": 19428696,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xfa1fdf0cfb94eabecf613ccd6b0c3a9247c21e64047cf330c000760970a02536",
+    "title": "[5.4.1] [Social] Funding Request: ENS Meta-Governance Working Group Term 5 (Q1/Q2)",
+    "type": "basic",
+    "votes": 256,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      799828.7696397421,
+      688931.4555874899,
+      144166.19380193463
+    ],
+    "scores_total": 1632926.4190291672,
+    "start": 1710363966,
+    "end": 1710795966,
+    "created": 1710363967,
+    "snapshot": 19428693,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xf3a4673fe04a3ecfed4a2f066f6ced1539a5466d61630428333360b843653c54",
+    "title": "[EP5.7][Social] Security Council",
+    "type": "basic",
+    "votes": 244,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1361923.9006468796,
+      3.23022253192259,
+      2.639968739238732
+    ],
+    "scores_total": 1361929.770838151,
+    "start": 1714800164,
+    "end": 1715232164,
+    "created": 1714800164,
+    "snapshot": 19794617,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x66d355555c24ed0d2fed0aee89e4fe009e2925c84144c4edc707d33e7c19e554",
+    "title": "[5.9.1] [Social] Funding Request: ENS Meta-Governance Working Group Term 5 (Q1/Q2)",
+    "type": "basic",
+    "votes": 176,
+    "choices": [
+      "For ",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1273980.1850491278,
+      12744.59313316166,
+      389.78446516584194
+    ],
+    "scores_total": 1287114.5626474551,
+    "start": 1717279649,
+    "end": 1717711649,
+    "created": 1717279650,
+    "snapshot": 19999842,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xca27ce450e2a404b51d7ec7979639561dc5d8302949b3a29e4dfef2a8993f018",
+    "title": "[EP 5.15][Social] ENS Governor Improvement Proposal: ProposalBond",
+    "type": "basic",
+    "votes": 107,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      801344.626028113,
+      757861.6326500004,
+      36936.13272517995
+    ],
+    "scores_total": 1596142.3914032937,
+    "start": 1727316000,
+    "end": 1727748000,
+    "created": 1727314440,
+    "snapshot": 20831522,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x8d16992852893f05b23b0e26de27c9e6b2a8de1193c991e14f81ef13cd943517",
+    "title": "[6.26] [Social] ENS Retro: An ENS DAO Retrospective & Stakeholder Analysis",
+    "type": "basic",
+    "votes": 109,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1134046.652704598,
+      755763.2844759962,
+      3351.020046475063
+    ],
+    "scores_total": 1893160.9572270692,
+    "start": 1764888335,
+    "end": 1765320335,
+    "created": 1764888335,
+    "snapshot": 23942698,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xed7bbde7c1136cbb5b9090a0abd48438c97a020b9e8a1e8f6257a46d068aa2e0",
+    "title": "[EP3.7] [Social] Approval of ENS Name Normalization Standard (ENSIP-15)",
+    "type": "basic",
+    "votes": 658,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1915993.039476854,
+      4.6920569543932675,
+      3.551081125389678
+    ],
+    "scores_total": 1916001.2826149343,
+    "start": 1686628206,
+    "end": 1687060206,
+    "created": 1686628216,
+    "snapshot": 17468512,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0x2c56d8776c8be3a824d010f94f00108716acaa31ede92cd03692e779af8a051d",
+    "title": "[6.6.1] [Social] April Funding Request - ENS Meta-Governance Working Group Term 6",
+    "type": "basic",
+    "votes": 170,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1602311.5991022713,
+      0.1947185787506478,
+      1.0330023344766626
+    ],
+    "scores_total": 1602312.8268231845,
+    "start": 1744808571,
+    "end": 1745240571,
+    "created": 1744808571,
+    "snapshot": 22281725,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  },
+  {
+    "id": "0xa9c47b281667a85f80e0cc9be5904438c9205e123352779cbb69b0ecf583307c",
+    "title": "[EP 6.14] [Social] Proposal to form the OpenBox Investment Committee",
+    "type": "basic",
+    "votes": 104,
+    "choices": [
+      "For",
+      "Against",
+      "Abstain"
+    ],
+    "scores": [
+      1339966.942543978,
+      0,
+      111423.70622945488
+    ],
+    "scores_total": 1451390.648773433,
+    "start": 1750884477,
+    "end": 1751316477,
+    "created": 1750884477,
+    "snapshot": 22783932,
+    "space": {
+      "id": "ens.eth",
+      "name": "ENS"
+    },
+    "dao": "ENS"
+  }
+]

@@ -1,0 +1,153 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs}
+\usepackage[hidelinks]{hyperref}
+\usepackage{float}
+\title{Power-Law Voting in Decentralized Governance: Outcome Sensitivity and Structural Resistance Across Four DAOs}
+\author{Sharvina Srivastava\\CHIREC International School\\\texttt{sharvina@outlook.com}\\ORCID: 0009-0009-5869-2197}
+\date{10 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Sublinear voting weights can reduce the concentration of effective voting power, but their effects on historical outcomes and resistance to identity fragmentation depend on the distribution of votes. We examine power-law reweighting in Arbitrum, Aave, Uniswap and ENS using a separate 113-proposal validation sample. Across the 101-point exponent grid, mean proposal-level effective-weight Gini increases from 0 at $\alpha=0$ to 0.889 at square-root weighting and 0.981 at $\alpha=1$. The number of validation winners differing from the linear-weighted result falls from 21 at $\alpha=0$ to 8 at $\alpha=0.5$ and zero at $\alpha=0.9$ and 1. The archived DAO-level median log-threshold curves have interior grid minima, ranging from 1.853 for Uniswap to 2.922 for Aave. At square-root weighting, the DAO-stratified Cliff's delta relating outcome reversal to lower modeled thresholds is $-0.838$ (50,000-permutation $p=0.00008$; 95\% bootstrap interval $[-0.990,-0.633]$). Yet a within-proposal randomized-choice benchmark yields a mean delta of $-0.918$; the observed association is not stronger than that benchmark (two-sided empirical $p=0.243$). A synthetic fixed-winner example demonstrates a non-monotonic continuous reversal boundary. These historical counterfactuals and single-attacker thresholds do not establish behavioral response or real-world attack feasibility.
+\end{abstract}
+\noindent\textbf{Keywords:} decentralized governance; power-law voting; identity fragmentation; counterfactual analysis; randomized benchmark.
+
+\section{Introduction}
+Token-weighted governance links a participant's recorded voting power to the influence exercised in a collective decision. Empirical research has documented unequal governance-token distributions, motivating questions about how alternative weighting rules would change concentration and outcomes \cite{jensen}. Square-root reweighting is related to, but is not the same mechanism as, quadratic voting with explicit vote prices and budgets \cite{lalley}. A historical reweighting exercise assigns new weights to recorded choices; it does not observe how people would behave under a newly deployed system.
+
+Sublinear weights also create a structural incentive to divide a fixed quantity of power across identities if those identities are independently eligible. This is an instance of the broader identity-fragmentation problem associated with Sybil attacks \cite{douceur}. We ask three related questions: how does the distribution of effective weight change with the exponent, when does the historical winning choice change, and how much identity fragmentation suffices to reverse an outcome under a specified model? These are distinct properties and should not be interpreted as interchangeable measures of governance quality.
+
+The present analysis builds on two earlier Arbitrum studies: a 15-proposal square-root counterfactual and a four-case analysis of square-root reversal thresholds \cite{previous1,previous2}. Those cases are reused here as a discovery sample; they are not independent new observations. This paper extends the model to a grid of power-law weights, analyzes a separate cross-DAO sample, examines a fixed-winner synthetic example, and compares a reversal--vulnerability association with randomized ballot choices.
+
+\section{Analytical framework}
+For a recorded positive voting-power amount $T_i$, let its effective weight be $w_\alpha(T_i)=T_i^\alpha$, with $0\leq\alpha\leq1$. We treat $T_i$ as the Snapshot voting-power field, not necessarily a transferable token balance or a unique person. The cases $\alpha=1$ and $\alpha=1/2$ correspond to linear and square-root weighting, respectively; $\alpha=0$ assigns one unit to each positive-power ballot. Choice scores are sums of effective weights. The counterfactual winner is the highest-scoring choice, subject to the implementation's tie checks.
+
+\subsection{A single-attacker threshold}
+Fix $0\leq\alpha<1$ and a winner with a strictly positive gap $G$ over a particular losing choice. A single losing-side voter has recorded power $T>0$ and baseline weight $W=T^\alpha$. If the voter divides $T$ equally among $k$ independently eligible identities, concavity gives aggregate weight $k(T/k)^\alpha=k^{1-\alpha}W$, the maximum over equal-sized identity allocations and, for a fixed $k$, over all nonnegative partitions of $T$. Holding all other choices and weights fixed, strict reversal requires
+\begin{equation}
+W(k^{1-\alpha}-1)>G.
+\end{equation}
+Thus, with $r=G/W$, the continuous boundary and minimum integer count are
+\begin{equation}
+B_\alpha=(1+r)^{1/(1-\alpha)},\qquad k^*=\lfloor B_\alpha\rfloor+1.
+\label{eq:threshold}
+\end{equation}
+The strict inequality matters when $B_\alpha$ is an integer. At $\alpha=1$, splitting fixed power does not increase its total linear weight, so it cannot overcome a positive gap under this model. For a specified losing choice, the strongest single observed attacker has the largest baseline weight on that choice. For a multi-choice proposal, a global single-attacker threshold takes the minimum over eligible losing choices, and need not equal the runner-up threshold.
+
+The gap and attacker weight both depend on $\alpha$, as can the winning choice. Even where the winner is fixed, the continuous log-boundary $\log B_\alpha=\log(1+r_\alpha)/(1-\alpha)$ can change direction as these components change. Integer thresholds are step functions of the boundary, so changes in the continuous boundary do not necessarily change the integer threshold at every exponent. Near exact integer boundaries, numerical precision requires special care.
+
+\section{Data and methods}
+\subsection{Proposal selection and recovery}
+The discovery sample comprises 15 purposively selected high-turnout Arbitrum proposals from the earlier study \cite{previous1}. The validation sample contains closed basic or single-choice proposals from 2023--2025 with at least 100 recorded ballots and positive aggregate voting power. A seeded selection of up to 30 proposals per DAO excluded discovery cases. The audited eligible pool contained 1,155 proposals; ascending and descending retrievals returned matching eligible sets. The seed was 20261210. This procedure defines an eligible pool but does not make the samples representative of all DAO governance.
+
+The recovered discovery files contain 866,324 records; 866,319 remain in the positive-power analysis files. The validation sample has 580,174 recovered records across 113 proposals, matching its archived expected ballot counts; 580,172 are positive-power records in the statistical sample. Combined, the recovered files contain 1,446,498 records, of which 1,446,491 are positive-power records in these analysis files. Across both samples, 127 of 128 proposals passed the configured validation checks.
+
+Grants Milestone 1 is the exception: 49,535 recovered ballots exceed the archived reported count of 49,531, and recovered voting power exceeds the archived total by approximately 7.738. The cause is unresolved. Its discovery results are retained as provisional, not silently adjusted. The original paper-era Grants ballot file was not located. Matching totals or traversals cannot prove that an upstream database is complete.
+
+\begin{table}[ht]
+\centering
+\caption{Validation sample and observed square-root winner changes. The discovery sample is separate and is not included in these counts.}
+\begin{tabular}{lrrrr}\toprule
+DAO & Eligible & Sample & Recovered ballots & Changed winner\\\midrule
+Arbitrum & 342 & 30 & 319,413 & 5\\
+Uniswap & 94 & 30 & 63,310 & 1\\
+Aave & 696 & 30 & 186,992 & 2\\
+ENS & 23 & 23 & 10,459 & 0\\\midrule
+Total & 1,155 & 113 & 580,174 & 8\\\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Grid, statistical comparison and benchmark}
+The archive evaluates 101 exponents from 0 to 1 in increments of 0.01. The discovery sensitivity table contains 1,515 proposal--exponent rows and the validation landscape contains 11,413, for 12,928 rows combined, including the flagged discovery proposal. The finite grid identifies grid-level patterns and transition intervals; it does not establish continuous optima. Positive-power ballots are used for weighting. The validation resistance curves summarize finite global single-attacker log-thresholds within each DAO; the $\alpha=1$ endpoint does not have a finite splitting threshold under the model.
+
+At $\alpha=1/2$, the primary comparison contrasts finite global single-attacker log-thresholds for proposals whose square-root winner differs from the linear winner with those whose winner does not change. Let $a_d$ and $b_d$ denote the reversal and unchanged threshold samples in DAO $d$. The DAO-specific Cliff's delta is the mean of $\operatorname{sign}(x-y)$ over all reversal--unchanged pairs; the stratified estimate weights each DAO's delta by its number of such pairs. DAOs without both groups do not contribute, so ENS is excluded. The negative sign means reversal proposals tend to have lower modeled thresholds.
+
+For the stratified permutation test, threshold values are held fixed while reversal labels are randomly reassigned within each informative DAO, preserving observed group sizes. We use 50,000 permutations and the two-sided empirical tail probability with the plus-one correction. The 95\% interval is the percentile interval from 10,000 bootstrap resamples, sampling reversal and unchanged proposals separately with replacement within each informative DAO. These are exploratory proposal-level procedures; shared voters, delegates and contexts may violate exchangeability or independence.
+
+To examine mathematical coupling, the null-model script permutes ballot choices within each proposal while retaining its voting-power values and the number of ballots assigned to each choice. It recalculates linear and square-root winners and thresholds for each randomized election. The archive reports 1,000 randomizations over 113 proposals (113,000 proposal evaluations); six randomizations have undefined stratified effects because no informative within-DAO comparison remains. This benchmark does not generate new participants or model strategic behavior.
+
+The economic-constraint analysis evaluates hypothetical identity costs, budgets and minimum-power constraints. These values are scenario inputs rather than empirically calibrated attack costs. The archived proposal-scenario file contains 84,750 rows, of which 15 are flagged as numerically borderline.
+
+\section{Results}
+\subsection{Concentration and outcome sensitivity}
+Across the 113 validated proposals, mean proposal-level effective-weight Gini and the number of winners differing from the $\alpha=1$ linear baseline vary across the exponent grid. Table~\ref{tab:grid} reports selected grid points; the complete 101-point analysis remains in the archived outputs. At $\alpha=0$, all positive-power ballots receive equal weight and the effective-weight Gini is zero. As $\alpha$ approaches one, concentration approaches the linear recorded-power distribution. Winner changes are not monotonic over the entire grid, so these selected points summarize rather than replace the proposal-level results.
+
+\begin{table}[ht]
+\centering
+\caption{Selected exponent-grid summaries in the 113-proposal validation sample. Mean Gini averages proposal-level effective-weight Gini values. Winner changes count proposals whose counterfactual winner differs from the linear-weighted winner. DAO denominators are Aave $n=30$, Arbitrum $n=30$, ENS $n=23$, and Uniswap $n=30$.}
+\label{tab:grid}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrr}\toprule
+$\alpha$ & Mean Gini & Total & Aave & Arbitrum & ENS & Uniswap\\\midrule
+0.00 & 0.000 & 21 & 5 & 9 & 1 & 6\\
+0.25 & 0.498 & 18 & 4 & 8 & 1 & 5\\
+0.50 & 0.889 & 8 & 2 & 5 & 0 & 1\\
+0.75 & 0.972 & 3 & 1 & 2 & 0 & 0\\
+0.90 & 0.979 & 0 & 0 & 0 & 0 & 0\\
+1.00 & 0.981 & 0 & 0 & 0 & 0 & 0\\\bottomrule
+\end{tabular}
+\end{table}
+
+At $\alpha=0.5$, mean proposal-level Gini is 0.937 in Aave, 0.845 in Arbitrum, 0.873 in ENS and 0.897 in Uniswap. At $\alpha=0$, it is zero in all four samples; at $\alpha=1$, the respective values are 0.993, 0.997, 0.944 and 0.982. These are descriptive summaries of the sampled proposals, not estimates for all DAO activity.
+
+\subsection{Counterexample and exponent sensitivity}
+The archived synthetic-election search produced a fixed-winner example whose continuous reversal boundary decreases and then increases on the evaluated grid. Choice B remains the winner across 100 points from $\alpha=0$ to $0.99$. The smallest archived value of $\log_{10} B_\alpha$ occurs at $\alpha=0.27$ (approximately 0.712), compared with approximately 0.778 at $\alpha=0$. The result is a numerical finite-grid counterexample to monotonicity of this continuous diagnostic, not a claim that every integer threshold moves at each grid step or a proof about the winner between all grid points.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=0.9\textwidth]{theoretical_counterexamples.png}
+\caption{Archived synthetic examples of the continuous reversal boundary. The plotted range is restricted to exponents at or below 0.9; the fixed-winner example was evaluated through 0.99.}
+\end{figure}
+
+In the 113-proposal validation sample, the archived DAO-specific median log-threshold curves have grid minima at $\alpha=0.14$ for Aave, 0.51 for Arbitrum, 0.41 for ENS and 0.32 for Uniswap. Table~\ref{tab:minima} reports the corresponding threshold values. These are descriptive finite-grid minima, not estimated optimal rules or evidence that each individual proposal has an interior minimum. Figure~\ref{fig:dao} displays the curves through $\alpha=0.9$.
+\begin{table}[ht]
+\centering
+\caption{DAO-level minima of median finite global single-attacker log-threshold over the 101-point exponent grid.}
+\label{tab:minima}
+\begin{tabular}{lrr}\toprule
+DAO & Grid-minimum $\alpha$ & Median $\log_{10} k$\\\midrule
+Aave & 0.14 & 2.922\\
+Arbitrum & 0.51 & 2.608\\
+ENS & 0.41 & 2.167\\
+Uniswap & 0.32 & 1.853\\\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[ht]
+\centering\includegraphics[width=0.9\textwidth]{cross_dao_resistance.png}
+\caption{Archived median finite global single-attacker log-thresholds by DAO. The dashed line marks square-root weighting. The figure displays exponents through 0.9, not the entire 0--1 analysis grid.}\label{fig:dao}
+\end{figure}
+
+\subsection{Outcome changes and randomized benchmark}
+At square-root weighting, eight of 113 validation proposals change winner relative to linear weighting: five in Arbitrum, two in Aave, one in Uniswap and none in ENS. Across 210 within-DAO pairs in the three informative DAOs, the archived stratified Cliff's delta is $-0.838$; under this sign convention, reversal cases tend to have lower global thresholds. The archived exploratory permutation $p$-value is $0.000080$ and its bootstrap interval is $[-0.990,-0.633]$. These summaries describe the comparison between observed groups; they do not resolve their shared mathematical construction.
+
+The randomized benchmark changes that interpretation. In each of 1,000 simulations, choice labels are shuffled among ballots within each proposal, preserving that proposal's voting-power values and choice counts; winners, thresholds and the stratified effect are recalculated. Six simulations yield undefined stratified effects, leaving 994. The mean delta is $-0.918$ and the median is $-0.931$, compared with the observed $-0.838$. The lower-tail Monte Carlo probability is computed as $[1+\#(\Delta_{sim}\leq\Delta_{obs})]/(994+1)=0.879$. The reported two-sided value doubles the smaller of the lower- and upper-tail probabilities, capped at one, giving $p=0.243$. Thus the observed negative association is not stronger than this randomized benchmark. This specific exchangeability benchmark does not establish the absence of all behavioral effects.
+\begin{figure}[ht]
+\centering\includegraphics[width=0.9\textwidth]{null_effect_distribution.png}
+\caption{Archived distribution of defined randomized stratified effects. The dashed line is the observed delta and the dotted line is the randomized median. The number of informative proposals and pairs can vary across simulations.}
+\end{figure}
+
+\subsection{Hypothetical constraints}
+The 84,750 archived proposal--scenario evaluations explore how modeled reversibility changes with hypothetical budgets and minimum-power requirements. They do not measure identity costs, on-chain execution constraints, detection or observed attacker behavior. Fifteen borderline cases are flagged for numerical caution; no claim about their exact classification is necessary for the main conclusion.
+
+\section{Discussion and limitations}
+The results distinguish three dimensions: unequal effective voting weights, historical winner changes under reweighting, and structural resistance to a particular identity-fragmentation model. Their relationships depend on the allocation of recorded power across choices and on the exponent. The fixed-winner example shows that a continuous resistance diagnostic need not move monotonically across the tested exponents, while the randomized experiment warns against interpreting the observed reversal--threshold association as an independent behavioral discovery.
+
+The discovery sample is high-turnout and purposive, and the validation pool is restricted by DAO, date, ballot type and minimum turnout. The validation analysis contains only eight square-root winner changes, and ENS contributes no reversal group to the stratified comparison. Proposals may share voters or delegates, and neither permutation exchangeability nor independence is assured. Historical counterfactuals hold recorded participation and choices fixed, rather than predicting behavior under a new rule. The model assumes a single attacker, fixed power, feasible equal division, independent eligible identities and unchanged opposing votes; it does not model coalitions, delegation restrictions, identity detection or real costs. A lower mathematical threshold is not proof of a practical attack.
+
+The 101-point grid limits resolution, while near-integer thresholds and the 15 flagged constraint cases require additional numerical verification. The unresolved Grants discrepancy affects one discovery case. Independent third-party replication and an assessment of data redistribution rights remain outstanding. No causal claim or claim of representativeness is made.
+
+\section{Conclusion}
+Power-law reweighting changes the relationship between recorded voting power and choice scores, but concentration reduction, winner changes and structural resistance are separate properties. Across the archived four-DAO validation sample, DAO-level resistance curves show interior grid minima, while a fixed-winner synthetic election shows non-monotonicity of the continuous boundary. The observed negative reversal--threshold association is not stronger than the within-proposal randomized benchmark. These findings motivate transparent diagnostics and careful null models, not conclusions about real attack feasibility or a universally optimal voting exponent.
+
+\section*{Data, code and reproducibility}
+The archived analysis includes manifests, scripts, validation summaries, derived tables and figures. Raw wallet-level ballots are excluded from the cautious public package; attempts to recover data from the live Snapshot API may differ from the original recovery. Rights in source metadata and data remain to be reviewed. The archive has not yet been independently replicated. The earlier discovery and four-case papers are cited below; no independent validation of their reused cases is implied.
+
+\begin{thebibliography}{9}
+\bibitem{jensen} J. R. Jensen, V. von Wachter and O. Ross, ``How Decentralized is the Governance of Blockchain-based Finance: Empirical Evidence from four Governance Token Distributions,'' arXiv:2102.10096, 2021. \url{https://arxiv.org/abs/2102.10096}.
+\bibitem{lalley} S. P. Lalley and E. G. Weyl, ``Quadratic Voting: How Mechanism Design Can Radicalize Democracy,'' \emph{AEA Papers and Proceedings}, 108, 33--37, 2018. \url{https://doi.org/10.1257/pandp.20181002}.
+\bibitem{douceur} J. R. Douceur, ``The Sybil Attack,'' \emph{Peer-to-Peer Systems}, 251--260, 2002. \url{https://doi.org/10.1007/3-540-45748-8_24}.
+\bibitem{previous1} S. Srivastava, ``An Empirical Evaluation of Quadratic Voting Counterfactuals in Token-Weighted Governance: A Case Study of the Arbitrum DAO,'' SSRN 7103878, 2026. \url{https://ssrn.com/abstract=7103878}.
+\bibitem{previous2} S. Srivastava, ``Beyond Static Reweighting: Sybil Reversal Thresholds in Square-Root Token Governance,'' SSRN 7761422, 2026. \url{https://ssrn.com/abstract=7761422}.
+\end{thebibliography}
+\end{document}
