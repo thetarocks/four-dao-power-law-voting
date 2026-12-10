@@ -93,4 +93,4 @@ The `paper/` directory contains the SSRN LaTeX source, compiled PDF, and manuscr
 
 ## Repository visibility
 
-This repository is prepared for private GitHub storage. Selected proposal titles and source metadata, along with derived results, remain subject to rights review. Keep the repository private until that review is complete. Raw wallet-level ballots are not included; `.gitignore` blocks common ballot-file paths from future additions.
+This repository is publicly accessible. Raw wallet-level ballots are not included; `.gitignore` blocks common ballot-file paths from future additions. Selected proposal titles, source metadata, and derived results remain. Their redistribution rights have not been independently established; public availability of source records does not by itself establish unrestricted redistribution rights. The MIT license in `LICENSE` applies only to original software; no new license over third-party data is asserted.
