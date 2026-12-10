@@ -89,7 +89,7 @@ See METHODOLOGY.md, DATA_DICTIONARY.md, and LIMITATIONS.md.
 
 ## Paper
 
-The `paper/` directory contains the non-SSRN LaTeX source, compiled PDF, and manuscript figures. The paper reports the archived four-DAO validation results and describes the unresolved recovery and data-rights limitations.
+The `paper/` directory contains the SSRN LaTeX source, compiled PDF, and manuscript figures. The paper reports the archived four-DAO validation results and describes the unresolved recovery and data-rights limitations.
 
 ## Repository visibility
 
