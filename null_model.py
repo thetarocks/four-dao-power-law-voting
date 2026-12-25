@@ -5,15 +5,14 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 from pathlib import Path
-from scipy.stats import mannwhitneyu
 
 ROOT = Path("cross_dao")
 DATA = ROOT / "recovered_ballots"
-OUT = ROOT / "null_model"
+OUT = ROOT / "null_model_10000"
 OUT.mkdir(exist_ok=True)
 
 SEED = 20261210
-N_SIM = 1000
+N_SIM = 10000
 
 rng = np.random.default_rng(SEED)
 
@@ -174,13 +173,7 @@ def stratified_delta(rows):
 
         pairs = len(a) * len(b)
 
-        u = mannwhitneyu(
-            a, b,
-            alternative="two-sided",
-            method="asymptotic"
-        ).statistic
-
-        numerator += 2 * u - pairs
+        numerator += np.sign(a[:, None] - b).sum()
         denominator += pairs
 
     if denominator == 0:

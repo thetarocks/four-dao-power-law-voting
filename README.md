@@ -87,6 +87,14 @@ assumptions, data validation caveats, and lack of independent replication.
 See METHODOLOGY.md, DATA_DICTIONARY.md, and LIMITATIONS.md.
 
 
+## Extended ballot-shuffle experiment
+
+After recovering the validation ballots, run `python null_model.py` from the repository root. The default is 10,000 simulations with NumPy seed 20261210. The script sums pairwise signs directly to compute stratified Cliff's delta.
+
+[Simulation rows](cross_dao/null_model_10000/null_simulations.csv) and [summary](cross_dao/null_model_10000/null_summary.csv) are available without raw ballots. Of 10,000 shuffles, 9,934 had comparable pairs. The remaining 66 have blank deltas and are excluded from the two-sided test (p = 0.22345). The mean reversal count uses all runs.
+
+The original [1,000-run archive](cross_dao/null_model/) remains separate. Its rows match the first 1,000 extended runs to within 1e-12.
+
 ## Paper
 
 The `paper/` directory contains the SSRN LaTeX source, compiled PDF, and manuscript figures. The paper reports the archived four-DAO validation results and describes the unresolved recovery and data-rights limitations.
